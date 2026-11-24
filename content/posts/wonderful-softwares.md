@@ -191,6 +191,7 @@ cover:
 | --- | --- |
 | [OBS Studio](https://obsproject.com/) | Desktop screen recorder |
 | [FFmpeg](https://ffmpeg.org/) | A complete, cross-platform solution to record, convert and stream audio and video |
+| [OpenComic](https://github.com/ollm/OpenComic) | Comic and Manga reader using Electron |
 
 ## Other Tools
 
