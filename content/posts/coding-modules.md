@@ -71,6 +71,8 @@ comments: true
 | [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) | A Python library designed for quick turnaround projects |
 | [Scapy](https://scapy.net/) | A powerful interactive packet manipulation library written |
 | [Flask](https://flask.palletsprojects.com/en/stable/) | A lightweight WSGI web application framework |
+| [mplfinance](https://github.com/matplotlib/mplfinance) | Financial markets data visualization using Matplotlib |
+| [AkShare](https://github.com/akfamily/akshare) | Simple financial data interface library |
 
 ## Javascript
 
