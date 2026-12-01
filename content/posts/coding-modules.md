@@ -73,6 +73,7 @@ comments: true
 | [Flask](https://flask.palletsprojects.com/en/stable/) | A lightweight WSGI web application framework |
 | [mplfinance](https://github.com/matplotlib/mplfinance) | Financial markets data visualization using Matplotlib |
 | [AkShare](https://github.com/akfamily/akshare) | Simple financial data interface library |
+| [Textual](https://textual.textualize.io/) | Build TUI application in Python |
 
 ## Javascript
 
