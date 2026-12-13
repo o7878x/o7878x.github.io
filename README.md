@@ -5,7 +5,7 @@ Hosted on GitHub Pages, deployed via GitHub Actions.
 
 ## Tech Stack
 
-- **Framework**: [Hugo](https://gohugo.io/) (v0.163.3+ extended)
+- **Framework**: [Hugo](https://gohugo.io/) (v0.172.2)
 - **Theme**: [PaperMod](https://github.com/adityatelange/hugo-PaperMod) (git submodule)
 - **Hosting**: GitHub Pages
 - **CI/CD**: GitHub Actions
