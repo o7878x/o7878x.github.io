@@ -51,13 +51,6 @@ params:
   ShowBreadCrumbs: true
   ShowRelatedPosts: true
 
-  # Search (Fuse.js)
-  fuseOpts:
-    shouldSort: true
-    threshold: 0.4
-    location: 0
-    distance: 1000
-
   # Favicon
   assets:
     favicon: "/favicon.ico"
