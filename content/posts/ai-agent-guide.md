@@ -30,6 +30,13 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 | [Stable Diffusion](https://stability.ai/) | Open image generation diffusion model |
 | [ComfyUI](https://www.comfy.org/) | Node-based workflow UI for diffusion models |
 
+## Model Hub
+
+| Name | Remark |
+| --- | --- |
+| [Hugging Face](https://huggingface.co/) | Models, datasets and Spaces |
+| [Civitai](https://civitai.com/) | Community hub for diffusion models and LoRAs |
+
 ## Harness
 
 | Harness | Remark |
