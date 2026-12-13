@@ -27,7 +27,7 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 
 | Name | Remark |
 | --- | --- |
-| [Stable Diffusion](https://stability.ai/) | Open image generation diffusion model |
+| [Stable Diffusion](https://github.com/CompVis/stable-diffusion) | Open image generation diffusion model |
 | [ComfyUI](https://www.comfy.org/) | Node-based workflow UI for diffusion models |
 
 ## Model Hub
