@@ -23,6 +23,13 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 | [DeepSeek](https://www.deepseek.com/) | |
 | [GLM](https://bigmodel.cn/) | |
 
+## Image Generation
+
+| Name | Remark |
+| --- | --- |
+| [Stable Diffusion](https://stability.ai/) | Open image generation diffusion model |
+| [ComfyUI](https://www.comfy.org/) | Node-based workflow UI for diffusion models |
+
 ## Harness
 
 | Harness | Remark |
