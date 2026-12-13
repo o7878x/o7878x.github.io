@@ -15,15 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: master
           fetch-depth: 0
 
       - name: Fetch profile README
         run: |
-          curl -sL -o /tmp/profile_readme.md \
+          curl -fsSL --retry 3 -o /tmp/profile_readme.md \
             "https://raw.githubusercontent.com/o7878x/o7878x/master/README.md"
+          test -s /tmp/profile_readme.md
 
       - name: Transform and update about page
         run: |
