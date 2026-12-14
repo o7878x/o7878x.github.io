@@ -18,10 +18,10 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 
 | Name | Remark |
 | --- | --- |
-| Claude | |
-| ChatGPT | |
-| [DeepSeek](https://www.deepseek.com/) | |
-| [GLM](https://bigmodel.cn/) | |
+| [Claude](https://claude.ai/) | Anthropic's Claude models |
+| [ChatGPT](https://chatgpt.com/) | OpenAI's ChatGPT models |
+| [DeepSeek](https://www.deepseek.com/) | Chinese open-source reasoning models |
+| [GLM](https://bigmodel.cn/) | Zhipu AI's GLM models |
 
 ## Image Generation
 
@@ -43,7 +43,7 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 | --- | --- |
 | [Claude Code](https://claude.com/product/claude-code) | Work with Claude directly in your codebase |
 | [Hermes Agent](https://hermes-agent.nousresearch.com/) | The agent that grows with you |
-| Codex | |
+| [Codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal |
 
 ## MCP Server & Client
 
@@ -53,7 +53,7 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 | [HowToCook MCP](https://github.com/worryzyy/HowToCook-mcp) | How to cook for Chinese |
 | [Amap MCP](https://lbs.amap.com/api/mcp-server) | Alibaba Amap MCP |
 | [Tavily MCP](https://www.tavily.com/) | MCP for search |
-| [Chrome devtools MCP](chrome-devtools-mcp) | Let agent inspect a live Chrome browser |
+| [Chrome devtools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents |
 
 ## Skills
 
@@ -67,8 +67,8 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 
 | Name | Remark |
 | --- | --- |
-| [Android CLI](https://developer.android.com/tools/agents/android-cli) | |
-| [Github CLI](https://cli.github.com/) | |
+| [Android CLI](https://developer.android.com/tools/agents/android-cli) | Command-line interface for building Android apps with AI agents |
+| [GitHub CLI](https://cli.github.com/) | GitHub's official command-line tool |
 
 ## Assistant
 
