@@ -62,6 +62,14 @@ Harness Engineering: <https://openai.com/zh-Hans-CN/index/harness-engineering/>
 | [Google Android skills](https://github.com/android/skills) | Google official Android skills |
 | [Android Skills](https://github.com/rcosteira79/android-skills) | Third party Android skills |
 | [Compose Skills](https://github.com/aldefy/compose-skill) | Jetpack Compose skills |
+| [Superpowers](https://github.com/obra/superpowers) | Agentic skills framework & software development workflow |
+
+## Spec-Driven Development
+
+| Name | Remark |
+| --- | --- |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Spec-driven development for AI coding assistants |
+| [Spec Kit](https://github.com/github/spec-kit) | GitHub's toolkit for spec-driven development |
 
 ## CLI Tools
 
