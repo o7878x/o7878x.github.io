@@ -6,7 +6,6 @@ tags:
 - Pandoc
 - usage
 summary: Introduce a useful command line tool and its basic usages
-comments: true
 ---
 
 # Usages About Pandoc

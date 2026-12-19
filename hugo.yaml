@@ -1,7 +1,6 @@
 baseURL: https://o7878x.github.io
 disablePathToLower: true
 defaultContentLanguage: en
-disqusShortname: o7878x
 defaultContentLanguageInSubdir: false
 title: o7878x's Github Page
 theme: PaperMod
@@ -45,7 +44,7 @@ params:
   env: "production"
   description: "Personal blog about technology and life"
   author: "o7878x"
-  comments: true
+  comments: false
 
   # Navbar and global settings
   defaultTheme: "dark"

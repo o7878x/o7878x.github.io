@@ -6,7 +6,6 @@ tags:
 - keyboard
 - shortcuts
 summary: A list of keyboard shortcuts
-comments: true
 ---
 
 | Keyboard Shortcut | Remark |

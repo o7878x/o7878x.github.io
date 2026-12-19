@@ -6,7 +6,6 @@ tags:
 - coding
 - software
 summary: A list of wonderful softwares
-comments: true
 weight: 1
 cover:
   image: "covers/samurai.jpg"

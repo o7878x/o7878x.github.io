@@ -6,7 +6,6 @@ tags:
 - github
 - git
 summary: 简单介绍通过修改项目Url方式，以SSH协议提交项目源代码
-comments: true
 ---
 
 In case you are indeed using the SSH URL, but still are asked for username and password when git pushing:

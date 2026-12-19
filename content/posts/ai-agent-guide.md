@@ -4,7 +4,6 @@ date: 2026-07-15T22:00:07+08:00
 tags:
   - draft
 summary: "Agent = Model + Harness"
-comments: true
 draft: false
 ---
 
