@@ -7,6 +7,7 @@ tags:
 - gems
 - image
 summary: 简单介绍Gems镜像源配置方法。
+description: 简单介绍Gems镜像源配置方法。
 ---
 
 # RubyGems 镜像

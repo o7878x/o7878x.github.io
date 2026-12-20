@@ -6,6 +6,7 @@ tags:
 - Lua
 - function
 summary: To show up the basic Lua function syntax
+description: To show up the basic Lua function syntax
 ---
 
 ## Defining Functions

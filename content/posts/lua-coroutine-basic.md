@@ -6,6 +6,7 @@ tags:
 - Lua
 - coroutine
 summary: To show up the basic Lua coroutine language.
+description: To show up the basic Lua coroutine language.
 ---
 
 # Coroutine Basics

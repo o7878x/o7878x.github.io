@@ -6,6 +6,7 @@ tags:
 - coding
 - software
 summary: A menu of coding tools
+description: A menu of coding tools
 ---
 
 ## C++

@@ -6,6 +6,7 @@ tags:
 - keyboard
 - shortcuts
 summary: A list of keyboard shortcuts
+description: A list of keyboard shortcuts
 ---
 
 | Keyboard Shortcut | Remark |

@@ -50,6 +50,10 @@ params:
   defaultTheme: "dark"
   disableThemeToggle: false
   showShareButtons: true
+
+  # Show table of contents on posts with headings
+  showToc: true
+  tocopen: false
   showCodeCopyButtons: true
   showReadingTime: true
   showPostNavLinks: true

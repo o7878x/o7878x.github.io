@@ -6,6 +6,7 @@ tags:
 - site
 - coding
 summary: A list of practical websites
+description: A list of practical websites
 ---
 
 ## Coding Sites Table

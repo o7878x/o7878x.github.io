@@ -6,9 +6,10 @@ tags:
 - coding
 - software
 summary: A list of wonderful softwares
+description: A list of wonderful softwares
 weight: 1
 cover:
-  image: "covers/samurai.jpg"
+  image: "covers/samurai.webp"
   alt: "Samurai cover art"
   caption: "Samurai"
   relative: false
